@@ -1,0 +1,24 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Temp / cache
+app/drive/temp/
+*.pdf
+
+# Secrets
+credentials.json
+metadata.json
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+credentials.json
+token.json
+app/drive/credentials.json
+app/drive/token.json
